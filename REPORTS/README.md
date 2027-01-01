@@ -1,6 +1,7 @@
 # Agent Reports
 
 Store concise, evidence-based reports grouped by area:
+- `REPORTS/BUG_FIXES/`
 - `REPORTS/DEVELOPMENT/`
 - `REPORTS/ART/`
 - `REPORTS/GAMEPLAY/`
