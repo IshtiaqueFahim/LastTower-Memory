@@ -12,12 +12,13 @@ _Last consolidated: 2026-12-26; bug-fix section added 2027-01-01. Re-verify time
 - Previously reported AAB size: approximately 78 MB.
 - Do not rebuild or regenerate the AAB without a demonstrated need.
 
-## Unmerged bug fixes (2027-01-01)
-- Game branch `task/continue-records-fixes`, commit `88d4c142e1f97da7a23a04a4948889da81a0b08b`. Awaiting review; not merged.
+## Bug fixes merged into `develop` (2027-01-01)
+- Game branch `task/continue-records-fixes`, commit `88d4c142e1f97da7a23a04a4948889da81a0b08b`.
+- Merged into `develop` with user approval, merge commit `30a1cd85a88f4be62f4043886fab4358a72fa581`. `main` is unchanged. Independent review is still open.
 - Fixes the Classic continue, the personal best after an ad, runs lost when leaving from Pause, and smaller ad and record issues.
 - Automated tests pass. Not yet tested on a device or with real ads.
 - The existing v1.0.1 (17) AAB does not contain these fixes. A new build needs user approval.
-- Open decision: shipped interstitial settings differ from `DECISIONS/MONETIZATION.md`.
+- Shipped interstitial settings differ from `DECISIONS/MONETIZATION.md`. The user asked for no change to the ad logic (2027-01-01).
 - Report: `REPORTS/BUG_FIXES/2027-01-01_CONTINUE_AND_RECORDS.md`.
 
 ## Upload-key reset

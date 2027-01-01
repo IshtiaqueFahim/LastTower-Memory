@@ -10,7 +10,7 @@
 | **Game commit with the fixes** | `88d4c142e1f97da7a23a04a4948889da81a0b08b` |
 | Base | `f4fa3a6` on `feature/city-balancing` (see "Branch base") |
 | Memory branch | `report/continue-records-fixes` (commit SHA in the task reply; a file cannot contain its own) |
-| PR / merge | No PR opened, nothing merged |
+| PR / merge | **Merged into `develop`** on 2027-01-01 with the user's approval, merge commit `30a1cd85a88f4be62f4043886fab4358a72fa581`. No PR; `main` unchanged |
 | Approval | The user approved the full recommended set before implementation |
 
 ## Objective
@@ -22,7 +22,8 @@ continued run never counted for the personal best. They also asked for a check f
 
 The protocol asks for task branches from the latest `develop` (`de0d1ec`). `develop` does not contain the
 v1.0.1 release commit (`13acd73`) and three other commits that are on `feature/city-balancing`, so the task
-branch starts at the head of that branch. Merging it into `develop` also brings those four commits.
+branch starts at the head of that branch. The merge into `develop` also brought those four commits. It had no
+conflicts, and the merged files are identical to the tested task branch.
 
 ## Bugs, causes and fixes
 
@@ -190,8 +191,10 @@ All automated, on a MacBook with headless Godot 4.7.2.
 
 ## Decisions needed from the user
 
-- Which interstitial values are correct: the approved ones or the shipped ones?
-- Whether to merge the task branch and prepare a new release build.
+- Whether to prepare a new release build, after a device check.
+
+Decided on 2027-01-01: the task branch was merged into `develop`, and the user asked for no change to the ad
+logic, so the shipped interstitial values stay. `DECISIONS/MONETIZATION.md` still lists the older values.
 
 ## Suggested review focus
 
